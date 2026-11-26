@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ametista Reabilitação Veterinária · Fisioterapia, acupuntura e ozonioterapia em Porto Alegre</title>
+<meta name="description" content="Clínica de reabilitação animal. Fisioterapia, acupuntura e ozonioterapia para cães e gatos, na clínica, em casa ou durante a internação. Porto Alegre e região. Aceitamos Petlove.">
+<link rel="icon" href="data:image/jpeg;base64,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">
+<link rel="preload" as="image" href="img/sala-1.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400&family=Fraunces:opsz,wght,SOFT@9..144,500..700,0..100&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --papel:#F8F5F1;
+    --lilas-claro:#EFE8F7;
+    --lilas:#D8CAEE;
+    --ametista:#8A5CC2;
+    --ametista-escura:#5B3A8C;
+    --tinta:#211A2B;
+    --texto:#554E62;
+    --linha:rgba(33,26,43,.12);
+    --serif:"Fraunces",Georgia,serif;
+    --sans:"Montserrat",system-ui,sans-serif;
+    --topo:78px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:var(--topo)}
+  body{font-family:var(--sans);color:var(--tinta);background:var(--papel);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{width:min(1180px,90vw);margin-inline:auto}
+
+  h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;line-height:1.08;font-variation-settings:"SOFT" 100,"WONK" 0,"opsz" 72}
+  h1 em,h2 em{font-style:normal;font-weight:600}
+  .n{font-style:normal!important}
+  em{font-style:italic;color:var(--ametista)}
+  .kicker{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ametista)}
+  .texto{color:var(--texto);max-width:54ch}
+
+  .btn{display:inline-flex;align-items:center;gap:.65rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:600;font-size:.98rem;text-decoration:none;white-space:nowrap;transition:background .2s}
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn-ametista{background:var(--ametista-escura);color:#fff}
+  .btn-ametista:hover{background:var(--tinta)}
+  .link{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--lilas);padding-bottom:2px;transition:border-color .2s}
+  .link:hover{border-color:var(--ametista)}
+
+  /* ---------- Cabeçalho ---------- */
+  header{position:sticky;top:0;z-index:40;height:var(--topo);background:rgba(248,245,241,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:100%;gap:1.5rem}
+  .marca{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+  .marca img{width:46px;height:46px;border-radius:50%}
+  .marca b{display:block;font-family:Comfortaa,sans-serif;font-weight:400;font-size:1.35rem;letter-spacing:.05em;line-height:1;color:var(--ametista-escura)}
+  .marca small{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--texto);margin-top:.3rem;white-space:nowrap}
+  .nav nav{display:flex;gap:2rem;font-weight:500;font-size:.95rem}
+  .nav nav a{text-decoration:none;color:var(--texto);white-space:nowrap}
+  .nav nav a:hover{color:var(--ametista-escura)}
+  .nav .btn{padding:.7rem 1.2rem;font-size:.9rem}
+  @media (max-width:980px){.nav nav{display:none}}
+  @media (max-width:440px){.nav .btn span{display:none}.nav .btn{padding:.75rem}}
+
+  /* =========================================================
+     PERCURSO DE SALA EM SALA
+     Uma cena fixa na tela. Ao rolar, a câmera vai recuando
+     (zoom out) dentro de uma sala e, em fade, passa para a
+     próxima, como num vídeo. O texto é o do site, por cima.
+     No fim, a clínica por fora com o endereço.
+     ========================================================= */
+  .percurso{position:relative;height:calc(var(--telas) * 100svh)}
+  .palco{position:sticky;top:var(--topo);height:calc(100svh - var(--topo));overflow:hidden;background:#EADFEF}
+  .fotos{position:absolute;inset:0;overflow:hidden}
+  .sala{position:absolute;inset:0;opacity:0;will-change:opacity,transform;transform-origin:50% 55%}
+  .sala:first-child{opacity:1}
+  .sala img{width:100%;height:100%;object-fit:cover;display:block}
+  /* véu claro do lado do texto, para leitura */
+  .veu{position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(90deg,rgb(248,245,241) 0%,rgb(248,245,241) 30%,rgba(248,245,241,.75) 48%,rgba(248,245,241,.3) 64%,rgba(248,245,241,0) 80%)}
+  /* na abertura, um véu claro no centro, atrás do logo */
+  .veu-centro{position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(ellipse 58% 62% at 50% 50%,rgba(248,245,241,.94) 0%,rgba(248,245,241,.8) 42%,rgba(248,245,241,.4) 72%,rgba(248,245,241,.15) 100%)}
+
+  /* névoa entre as salas: manchas claras e lilás bem desfocadas */
+  .nevoa{position:absolute;inset:-25% -45%;pointer-events:none;opacity:0;filter:blur(34px);will-change:opacity,transform;
+    background:
+      radial-gradient(26% 34% at 18% 42%,rgba(255,255,255,.95),rgba(255,255,255,0) 70%),
+      radial-gradient(30% 30% at 42% 66%,rgba(234,222,247,.92),rgba(234,222,247,0) 70%),
+      radial-gradient(28% 36% at 63% 34%,rgba(255,251,253,.96),rgba(255,251,253,0) 70%),
+      radial-gradient(32% 30% at 84% 62%,rgba(228,214,244,.9),rgba(228,214,244,0) 70%),
+      radial-gradient(44% 46% at 50% 50%,rgba(250,247,252,.85),rgba(250,247,252,0) 75%)}
+
+  /* abertura: só o logo, como uma marca centralizada */
+  .tela.abertura{justify-content:center;text-align:center}
+  .marca-grande{display:flex;flex-direction:column;align-items:center}
+  .marca-grande img{width:120px;height:120px;border-radius:50%;display:block}
+  /* brilho de pedra preciosa no logo, toda vez que a abertura aparece */
+  .joia-caixa{position:relative;display:inline-block}
+  .joia{position:relative;display:block;border-radius:50%;overflow:hidden;box-shadow:0 22px 50px -22px rgba(91,58,140,.55)}
+  .joia::after{content:"";position:absolute;inset:-30%;pointer-events:none;transform:translateX(-130%) rotate(0deg);
+    background:linear-gradient(115deg,rgba(255,255,255,0) 36%,rgba(190,155,234,.5) 45%,rgba(255,255,255,1) 50%,rgba(190,155,234,.5) 55%,rgba(255,255,255,0) 64%);mix-blend-mode:normal}
+  .joia.brilha::after{animation:reflexo 1.4s cubic-bezier(.45,0,.2,1) .25s both}
+  @keyframes reflexo{from{transform:translateX(-130%)}to{transform:translateX(130%)}}
+  .faisca{position:absolute;width:22px;height:22px;pointer-events:none;opacity:0;filter:drop-shadow(0 0 6px rgba(190,155,234,.9))}
+  .faisca svg{width:100%;height:100%;fill:#fff}
+  .faisca.f1{top:2px;right:-8px;width:26px;height:26px}
+  .faisca.f3{left:52%;top:58%;width:16px;height:16px;z-index:2;transform-origin:center}
+  .faisca.f2{bottom:10px;left:-4px;width:14px;height:14px}
+  .brilhando .faisca.f1{animation:cintila 1.1s ease-out 1.05s both}
+  .brilhando .faisca.f2{animation:cintila .9s ease-out 1.35s both}
+  .brilhando .faisca.f3{animation:cintila .8s ease-out .85s both}
+  @keyframes cintila{0%{opacity:0;transform:scale(0) rotate(0deg)}45%{opacity:1;transform:scale(1.15) rotate(45deg)}100%{opacity:0;transform:scale(.2) rotate(90deg)}}
+  @media (prefers-reduced-motion:reduce){.joia.brilha::after,.brilhando .faisca{animation:none}}
+  .marca-grande .nome{font-family:Comfortaa,sans-serif;font-weight:400;font-size:clamp(3rem,8vw,5.6rem);letter-spacing:.2em;padding-left:.2em;line-height:1;color:var(--ametista-escura);margin-top:1.6rem}
+  .marca-grande .sub{display:flex;align-items:center;gap:1rem;margin-top:1.1rem;font-size:.82rem;letter-spacing:.42em;padding-left:.42em;color:var(--texto)}
+  .marca-grande .sub::before,.marca-grande .sub::after{content:"";width:46px;height:1px;background:var(--ametista);opacity:.5}
+  .role{position:absolute;left:max(5vw,calc((100% - 1180px)/2));bottom:30px;display:flex;align-items:center;gap:.7rem;font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ametista-escura)}
+  .role svg{width:18px;height:18px}
+
+  .tela{position:absolute;inset:0;display:flex;align-items:center;opacity:0;visibility:hidden;will-change:opacity,transform}
+  .tela.primeira{opacity:1;visibility:visible}
+  .bloco{max-width:560px}
+
+  .intro h1{font-size:clamp(2.2rem,4vw,3.4rem);margin:1rem 0 1.2rem}
+  .intro p{font-size:1.08rem;color:var(--texto)}
+  .acoes{display:flex;align-items:center;gap:1.6rem;flex-wrap:wrap;margin:2rem 0 2.2rem}
+  .fatos{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;border-top:1px solid var(--linha);padding-top:1.2rem;font-size:.86rem;color:var(--texto);line-height:1.35}
+  .fatos span{padding:0 1rem;border-left:1px solid var(--linha)}
+  .fatos span:first-child{padding-left:0;border:0}
+  .fatos b{display:block;color:var(--tinta);font-weight:600}
+
+  .dupla .kicker{display:block;margin-bottom:1.6rem}
+  .servico{border-top:1.5px solid var(--ametista);padding-top:1.1rem}
+  .servico + .servico{margin-top:2rem}
+  .servico .n{font-family:var(--serif);font-style:italic;color:var(--ametista);font-size:1.05rem}
+  .servico h2{font-size:clamp(1.7rem,2.8vw,2.3rem);margin:.2rem 0 .55rem}
+  .servico p{color:var(--texto);font-size:.98rem}
+  .servico a{display:inline-flex;align-items:center;gap:.45rem;margin-top:.75rem;font-weight:600;font-size:.92rem;text-decoration:none;color:var(--ametista-escura);border-bottom:1.5px solid var(--lilas);padding-bottom:2px}
+  .servico a:hover{border-color:var(--ametista)}
+  .servico a svg{width:16px;height:16px}
+
+  .endereco h2{font-size:clamp(2.2rem,4.4vw,3.7rem);margin:1rem 0 .4rem}
+  .endereco .bairro span{white-space:nowrap}
+  .endereco .bairro{font-family:var(--serif);font-size:clamp(1.2rem,2vw,1.55rem);color:var(--texto)}
+  .contatos{display:grid;grid-template-columns:auto auto;gap:.8rem 2.4rem;padding-top:1.2rem;border-top:1px solid var(--linha);font-size:.95rem;justify-content:start}
+  .contatos dt{color:var(--ametista);font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+  .contatos dd a{text-decoration:none;font-weight:600}
+  .contatos dd a:hover{color:var(--ametista-escura)}
+
+  /* ---------- Celular: a sala numa faixa no topo, o texto embaixo em fundo sólido ---------- */
+  @media (max-width:760px){
+    .palco{--foto:38%;background:var(--papel)}
+    .fotos{bottom:auto;height:var(--foto)}
+    .sala{transform-origin:50% 50%}
+    /* a faixa da foto termina num fade para a cor sólida do fundo */
+    .veu{top:0;bottom:auto;height:calc(var(--foto) + 6px);background:linear-gradient(180deg,rgba(248,245,241,0) 45%,rgba(248,245,241,.7) 72%,rgb(248,245,241) 90%,rgb(248,245,241) 100%)}
+    .tela{top:calc(var(--foto) - 14px);bottom:0;align-items:flex-start;padding:0 0 1rem}
+    .tela .wrap{width:100%;padding:0 22px}
+    .kicker{font-size:.62rem;letter-spacing:.08em}
+    .intro h1{font-size:clamp(1.6rem,7.4vw,1.95rem);margin:.5rem 0 .6rem;line-height:1.1}
+    .intro p{font-size:.88rem;line-height:1.55}
+    .acoes{margin:1rem 0 0;gap:1.1rem}
+    .acoes .btn{padding:.8rem 1.2rem;font-size:.9rem}
+    .fatos{display:none}
+    .dupla .kicker{margin-bottom:.7rem}
+    .servico{padding-top:.7rem}
+    .servico + .servico{margin-top:.9rem}
+    .servico h2{font-size:clamp(1.35rem,6vw,1.6rem);margin:.1rem 0 .35rem}
+    .servico p{font-size:.84rem;line-height:1.5}
+    .servico a{margin-top:.45rem;font-size:.84rem}
+    .endereco h2{font-size:clamp(1.9rem,8.5vw,2.3rem);margin:.5rem 0 .3rem}
+    .endereco .bairro{font-size:1.02rem}
+    .endereco .acoes{margin:1rem 0 1.1rem}
+    .contatos{grid-template-columns:1fr 1fr;gap:.6rem 1rem;font-size:.84rem;padding-top:.9rem}
+    /* abertura no celular: logo centralizado na área abaixo da foto */
+    .veu-centro{display:none}
+    .tela.abertura{align-items:flex-start;padding-top:0}
+    .marca-grande img{width:96px;height:96px}
+    .joia-caixa{margin-top:-34px}
+    .joia{border:4px solid var(--papel)}
+    .marca-grande .nome{font-size:2.6rem;margin-top:1rem}
+    .marca-grande .sub{font-size:.66rem;letter-spacing:.3em;padding-left:.3em;gap:.6rem}
+    .marca-grande .sub::before,.marca-grande .sub::after{width:24px}
+    .role{left:22px;bottom:22px}
+  }
+  /* celulares baixos: ainda mais compacto */
+  @media (max-width:760px) and (max-height:700px){
+    .palco{--foto:28%}
+    .intro p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+    .servico p{font-size:.8rem}
+  }
+
+  /* ---------- Telas 5 e 6: atendimentos e como funciona (dentro do percurso) ---------- */
+  .tela .larga{display:block}
+  .at-topo{display:grid;grid-template-columns:1fr 1fr;gap:1rem 5rem;align-items:end}
+  .at-topo h2{font-size:clamp(2rem,3.6vw,3rem);margin-top:.8rem}
+  .at-topo .texto{max-width:44ch}
+  .formatos{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(1.6rem,3vw,2.4rem)}
+  .formato{background:rgba(255,255,255,.94);border-radius:20px;padding:1.5rem 1.5rem 1.6rem;box-shadow:0 18px 40px -28px rgba(33,26,43,.35)}
+  .formato small{display:block;font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ametista);margin-bottom:.9rem}
+  .formato h3{font-size:1.55rem;margin-bottom:.4rem}
+  .formato p{color:var(--texto);font-size:.88rem;line-height:1.6}
+  .passos-tit{font-size:clamp(2rem,3.6vw,3rem);margin:.8rem 0 clamp(1.6rem,3vw,2.4rem);max-width:16ch}
+  .passos{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  .passos li{background:rgba(255,255,255,.94);border-radius:20px;padding:1.5rem 1.5rem 1.6rem;box-shadow:0 18px 40px -28px rgba(33,26,43,.35)}
+  .passos .n{font-family:var(--serif);font-size:2rem;color:var(--ametista);line-height:1;display:block;margin-bottom:.7rem}
+  .passos b{display:block;font-weight:600;margin-bottom:.3rem}
+  .passos p{color:var(--texto);font-size:.9rem}
+  @media (max-width:1080px){.formatos{grid-template-columns:repeat(2,1fr)}.formato p{font-size:.84rem}}
+  @media (max-width:860px){.at-topo{grid-template-columns:1fr}.at-topo .texto{display:none}}
+  @media (max-width:760px){
+    .tela .larga{width:100%;padding:0 22px}
+    /* no celular os cartões viram uma faixa que desliza para o lado */
+    .formatos,.passos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.8rem;margin:.9rem -22px 0;padding:0 22px .4rem;scrollbar-width:none}
+    .formatos::-webkit-scrollbar,.passos::-webkit-scrollbar{display:none}
+    .formato,.passos li{flex:0 0 80%;scroll-snap-align:start;padding:1.1rem 1.1rem 1.2rem;box-shadow:0 10px 26px -18px rgba(33,26,43,.4)}
+    .formato h3{font-size:1.3rem}.formato p,.passos p{font-size:.84rem}.formato small{margin-bottom:.5rem}
+    .at-topo h2,.passos-tit{font-size:clamp(1.4rem,6.4vw,1.7rem);margin-top:.5rem}
+    .passos-tit{margin-bottom:.2rem}
+  }
+
+  footer{border-top:1px solid var(--linha);padding:1.8rem 0 5.5rem;font-size:.82rem;color:var(--texto)}
+  footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  .flutuante{position:fixed;right:20px;bottom:20px;z-index:50;display:flex;align-items:center;gap:.55rem;background:var(--ametista-escura);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;padding:.8rem 1.1rem .8rem .9rem;border-radius:999px;box-shadow:0 14px 30px -12px rgba(33,26,43,.5);transition:background .2s}
+  .flutuante:hover{background:var(--tinta)}
+  .flutuante svg{width:22px;height:22px}
+  @media (max-width:760px){.flutuante{display:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wpp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2 0 12 0 5.5 0 .2 5.3.2 11.8c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.3z"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header id="topo">
+  <div class="wrap nav">
+    <a class="marca" href="#inicio" data-p="0" aria-label="Ametista Reabilitação Veterinária, início">
+      <img src="data:image/jpeg;base64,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" alt="" width="46" height="46">
+      <span><b>ametista</b><small>reabilitação veterinária</small></span>
+    </a>
+    <nav aria-label="Seções">
+      <a href="#inicio" data-p="2">Serviços</a>
+      <a href="#inicio" data-p="5">Atendimentos</a>
+      <a href="#inicio" data-p="7">Endereço</a>
+    </nav>
+    <a class="btn btn-ametista" data-wpp href="#"><svg><use href="#i-wpp"/></svg><span>Agendar avaliação</span></a>
+  </div>
+</header>
+
+<main>
+<!-- Salas (img/): sala-1 recepção/consultório, sala-2 consultório, sala-3 procedimentos,
+     sala-4 day care, fachada (fim). Se sala-4 ou a fachada nova ainda não existirem,
+     o site usa provisoriamente outra imagem (ver data-reserva). -->
+<div class="percurso" id="inicio" style="--telas:8">
+  <div class="palco">
+    <div class="fotos">
+    <div class="sala"><img src="img/sala-1.webp" alt="Consultório da clínica em tons de lilás"></div>
+    <div class="sala"><img src="img/sala-2.webp" alt="Sala de atendimento da clínica"></div>
+    <div class="sala"><img src="img/sala-3.webp" alt="Sala de procedimentos da clínica"></div>
+    <div class="sala"><img src="img/sala-4.webp" data-reserva="img/sala-2.webp" alt="Espaço de day care"></div>
+    <div class="sala"><img src="img/sala-5.webp" data-reserva="img/sala-1.webp" alt="Sala da clínica"></div>
+    <div class="sala"><img src="img/sala-6.webp" data-reserva="img/sala-3.webp" alt="Sala da clínica"></div>
+    <div class="sala"><img src="img/fachada.webp" data-reserva="img/fachada.jpg" alt="Fachada da clínica"></div>
+    <!-- névoa suave que atravessa a tela na troca de uma sala para outra -->
+    <div class="nevoa" aria-hidden="true"></div>
+    </div>
+    <div class="veu"></div>
+    <div class="veu-centro" aria-hidden="true"></div>
+
+    <!-- 0. Abertura: só o logo -->
+    <div class="tela primeira abertura" data-sala="0">
+      <div class="marca-grande">
+        <span class="joia-caixa">
+          <span class="joia"><img src="img/logo.jpg" alt="" width="120" height="120"></span>
+          <span class="faisca f1" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span>
+          <span class="faisca f3" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span>
+          <span class="faisca f2" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg></span>
+        </span>
+        <span class="nome">ametista</span>
+        <span class="sub">reabilitação veterinária</span>
+      </div>
+      <a class="role" href="#inicio" data-p="1">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 4v16M6 14l6 6 6-6"/></svg>
+        Role para conhecer
+      </a>
+    </div>
+
+    <!-- 1. Apresentação -->
+    <div class="tela" data-sala="0"><div class="wrap"><div class="bloco intro">
+      <span class="kicker">Clínica de reabilitação animal · Porto Alegre</span>
+      <h1>Na Ametista,&nbsp;o<br>atendimento&nbsp;é <em>verdadeiramente individualizado.</em></h1>
+      <p>Fisioterapia, acupuntura e ozonioterapia. Cada paciente é acompanhado de perto, e todo o corpo clínico conhece o caso, entende as particularidades e sabe exatamente como conduzir a sessão.</p>
+      <div class="acoes">
+        <a class="btn btn-ametista" data-wpp href="#"><svg><use href="#i-wpp"/></svg>Agendar avaliação</a>
+        <a class="link" href="#inicio" data-p="2">Nossos serviços</a>
+      </div>
+      <div class="fatos">
+        <span><b>Clínica, domicílio e internações</b>você escolhe o formato</span>
+        <span><b>Porto Alegre</b>e região metropolitana</span>
+        <span><b>Aceitamos Petlove</b>plano de saúde pet</span>
+      </div>
+    </div></div></div>
+
+    <!-- 2. Fisioterapia + Acupuntura -->
+    <div class="tela" data-sala="1"><div class="wrap"><div class="bloco dupla">
+      <span class="kicker">Nossos serviços</span>
+      <div class="servico"><span class="n">01</span><h2>Fisioterapia</h2>
+        <p>Vai muito além de recuperar movimentos: também ajuda a aliviar desconfortos, preservar a funcionalidade e proporcionar mais qualidade em diferentes fases da vida.</p></div>
+      <div class="servico"><span class="n">02</span><h2>Acupuntura</h2>
+        <p>Uma das técnicas que utilizamos durante os nossos atendimentos.</p></div>
+    </div></div></div>
+
+    <!-- 3. Ozonioterapia + Librela -->
+    <div class="tela" data-sala="2"><div class="wrap"><div class="bloco dupla">
+      <span class="kicker">Nossos serviços</span>
+      <div class="servico"><span class="n">03</span><h2>Ozonioterapia</h2>
+        <p>Uma das técnicas que podemos aplicar durante as sessões, com benefícios no tratamento de infecções, inflamações e feridas.</p></div>
+      <div class="servico"><span class="n">04</span><h2>Librela</h2>
+        <p>Medicamento injetável para o controle da dor associada à osteoartrite em cães, com aplicação mensal. Converse com as nossas veterinárias.</p></div>
+    </div></div></div>
+
+    <!-- 4. Day care e hospedagem + Parceiros -->
+    <div class="tela" data-sala="3"><div class="wrap"><div class="bloco dupla">
+      <span class="kicker">Nossos serviços</span>
+      <div class="servico"><span class="n">05</span><h2>Day care e hospedagem</h2>
+        <p>Na Ametista em Movimento, seu cão pode passar o dia na creche e fazer a sessão de fisioterapia nesse período. Day care manhã, tarde ou dia todo; hospedagem com pernoite ou 24 horas.</p></div>
+      <div class="servico"><span class="n">06</span><h2>Parceiros na clínica</h2>
+        <p>Consultas clínicas, vacinas, exames laboratoriais e de imagem, odontologia e especialidades como ortopedia, neurologia, cardiologia, endocrinologia, nefrologia, nutrologia e gastrologia.</p></div>
+    </div></div></div>
+
+    <!-- 5. Atendimentos -->
+    <div class="tela" data-sala="4"><div class="wrap larga">
+      <div class="at-topo">
+        <div>
+          <span class="kicker">Atendimentos</span>
+          <h2>Na clínica, em casa ou na <em>internação.</em></h2>
+        </div>
+        <p class="texto">Atendemos em nossa clínica, internações e a domicílio, em Porto Alegre e região metropolitana.</p>
+      </div>
+      <div class="formatos">
+        <div class="formato"><small>Bairro São João</small><h3>Presencial</h3><p>Na nossa clínica, uma estrutura completa para as sessões de reabilitação, em um ambiente tranquilo, relaxante e acolhedor, preparado para receber pets com os mais diversos temperamentos.</p></div>
+        <div class="formato"><small>Porto Alegre e região</small><h3>A domicílio</h3><p>Equipe pioneira na reabilitação veterinária a domicílio em Porto Alegre. Levamos todos os equipamentos necessários, com a mesma qualidade do atendimento na clínica.</p></div>
+        <div class="formato"><small>Você escolhe</small><h3>Híbrido</h3><p>Em alguns dias fica melhor nos receber na sua casa, em outros ir até a clínica? Aqui você pode escolher o espaço mais adequado para a sua rotina.</p></div>
+        <div class="formato"><small>Sem esperar a alta</small><h3>Internação</h3><p>Seu pet não precisa interromper as sessões de fisioterapia ou aguardar a alta para iniciar. Nossa equipe vai até a clínica onde ele está.</p></div>
+      </div>
+    </div></div>
+
+    <!-- 6. Como funciona -->
+    <div class="tela" data-sala="5"><div class="wrap larga">
+      <span class="kicker">Como funciona</span>
+      <h2 class="passos-tit">Do primeiro contato ao <em>acompanhamento.</em></h2>
+      <ol class="passos">
+        <li><span class="n">1</span><b>Agende uma avaliação</b><p>Entre em contato pelo WhatsApp e agende uma avaliação para o seu pet.</p></li>
+        <li><span class="n">2</span><b>Tratamento individualizado</b><p>Cada paciente passa por avaliação para determinação do diagnóstico e do tratamento individualizado.</p></li>
+        <li><span class="n">3</span><b>Acompanhamento em equipe</b><p>Todo o corpo clínico conhece o caso, e as veterinárias se reúnem semanalmente para acompanhar a evolução e ajustar protocolos.</p></li>
+      </ol>
+    </div></div>
+
+    <!-- 7. Endereço -->
+    <div class="tela" data-sala="6"><div class="wrap"><div class="bloco endereco">
+      <span class="kicker">Onde estamos</span>
+      <h2>Rua Portugal, 544</h2>
+      <p class="bairro"><span>Bairro São João</span> · <span>Porto Alegre, RS · 90520-310</span></p>
+      <div class="acoes">
+        <a class="btn btn-ametista" data-wpp href="#"><svg><use href="#i-wpp"/></svg>Agendar avaliação</a>
+        <a class="link" href="https://maps.app.goo.gl/8cHrLyjaUN7wAjGq8" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+      <dl class="contatos">
+        <div><dt>WhatsApp</dt><dd><a data-wpp href="#">(51) 99126-3650</a></dd></div>
+        <div><dt>Day care e hospedagem</dt><dd><a data-wpp data-tel="5551980263650" data-msg="Olá! Gostaria de saber mais sobre a Ametista em Movimento." href="#">(51) 98026-3650</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/ametista.vet/" target="_blank" rel="noopener">@ametista.vet</a></dd></div>
+        <div><dt>Plano</dt><dd>Aceitamos Petlove</dd></div>
+      </dl>
+    </div></div></div>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="ano"></span> Ametista Reabilitação Veterinária</span>
+    <span>Cada paciente deve passar por avaliação para determinação do diagnóstico e tratamento individualizado.</span>
+  </div>
+</footer>
+
+<a class="flutuante" data-wpp href="#" aria-label="Falar no WhatsApp"><svg><use href="#i-wpp"/></svg><span>Fale com a gente</span></a>
+
+<script>
+  const WPP = '5551991263650';
+  const MSG = 'Olá! Vim pelo site e gostaria de agendar uma avaliação para o meu pet.';
+  document.querySelectorAll('[data-wpp]').forEach(a => {
+    a.href = `https://wa.me/${a.dataset.tel || WPP}?text=${encodeURIComponent(a.dataset.msg || MSG)}`;
+    a.target = '_blank'; a.rel = 'noopener';
+  });
+  document.getElementById('ano').textContent = new Date().getFullYear();
+
+  // imagem provisória enquanto a definitiva não estiver na pasta
+  document.querySelectorAll('img[data-reserva]').forEach(img => {
+    const usarReserva = () => { if (img.src.indexOf(img.dataset.reserva) < 0) img.src = img.dataset.reserva; };
+    if (img.complete && !img.naturalWidth) usarReserva();          // já falhou antes do script rodar
+    else img.addEventListener('error', usarReserva, {once: true});
+  });
+
+  /* ================= Percurso de sala em sala ================= */
+  const percurso = document.querySelector('.percurso');
+  const palco = percurso.querySelector('.palco');
+  const salas = [...palco.querySelectorAll('.sala')];
+  const telas = [...palco.querySelectorAll('.tela')];
+  const N = telas.length;                 // 5 telas: progresso de 0 a 4
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const lim = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const alturaTopo = () => document.getElementById('topo').offsetHeight;
+  const curso = () => percurso.offsetHeight - palco.offsetHeight;
+  const progresso = () => lim((alturaTopo() - percurso.getBoundingClientRect().top) / curso()) * (N - 1);
+
+  // Cada tela diz em qual sala acontece (data-sala). Uma sala pode durar mais de uma tela:
+  // ela entra em fade já aproximada e vai recuando sem parar até a próxima cobrir.
+  const ZOOM_ENTRADA = 1.42, ZOOM_SAIDA = 1.0;
+  const salaDaTela = telas.map(t => +t.dataset.sala);
+  const vidaSala = salas.map((_, k) => ({ini: salaDaTela.indexOf(k), fim: salaDaTela.lastIndexOf(k)}));
+  // momentos de troca de sala, onde a névoa passa (no meio do fade entre as fotos)
+  const trocas = vidaSala.slice(1).map(v => v.ini - .35);
+  const nevoa = palco.querySelector('.nevoa');
+  const veu = palco.querySelector('.veu');
+  const veuCentro = palco.querySelector('.veu-centro');
+  const celular = matchMedia("(max-width:760px)");
+
+  const joia = palco.querySelector(".joia"), joiaCaixa = palco.querySelector(".joia-caixa");
+  let aberturaVisivel = false;
+  function brilhar() {
+    joia.classList.remove("brilha"); joiaCaixa.classList.remove("brilhando");
+    void joia.offsetWidth;                         // reinicia a animação
+    joia.classList.add("brilha"); joiaCaixa.classList.add("brilhando");
+  }
+
+  function desenhar() {
+    const p = progresso();
+    salas.forEach((s, k) => {
+      const {ini, fim} = vidaSala[k];
+      if (ini < 0) return;
+      const comeco = k === 0 ? 0 : ini - .55;
+      const vida = lim((p - comeco) / (fim + 1 - comeco));      // 0 ao aparecer, 1 quando a próxima já cobriu
+      const z = k === 0 ? 1.22 - .22 * vida : ZOOM_ENTRADA - (ZOOM_ENTRADA - ZOOM_SAIDA) * vida;
+      s.style.opacity = k === 0 ? 1 : lim((p - ini + .55) / .4).toFixed(3);
+      s.style.transform = calmo ? 'none' : `scale(${z.toFixed(4)})`;
+    });
+
+    // névoa: aparece forte no meio de cada troca de sala e some logo depois
+    const n = trocas.reduce((m, c) => Math.max(m, 1 - Math.abs(p - c) / .42), 0);
+    nevoa.style.opacity = (lim(n) * .92).toFixed(3);
+    nevoa.style.transform = calmo ? 'none' : `translateX(${(-(p * 9) % 18).toFixed(2)}%) scale(${(1.05 + .12 * lim(n)).toFixed(3)})`;
+
+    // na abertura o véu é centralizado (logo no meio); depois volta o véu lateral
+    const abertura = lim((.45 - p) / .25);
+    veuCentro.style.opacity = abertura.toFixed(3);
+    // brilho no logo: dispara toda vez que a abertura volta a ficar visível
+    const visivel = abertura;
+    if (visivel > .9 && !aberturaVisivel) { aberturaVisivel = true; brilhar(); }
+    else if (visivel < .1) aberturaVisivel = false;
+    veu.style.opacity = celular.matches ? 1 : (1 - abertura).toFixed(3); // no celular o véu é o fade da faixa da foto
+
+    telas.forEach((el, i) => {
+      const t = p - i;
+      const entra = i === 0 ? 1 : lim((t + .35) / .2);
+      const sai = i === N - 1 ? 1 : lim((.4 - t) / .2);
+      const o = Math.min(entra, sai);
+      el.style.opacity = o.toFixed(3);
+      el.style.visibility = o > .01 ? 'visible' : 'hidden';
+      el.style.transform = calmo ? 'none' : `translateY(${((1 - o) * (t < 0 ? 22 : -22)).toFixed(1)}px)`;
+    });
+  }
+
+  let pendente = false;
+  addEventListener('scroll', () => {
+    if (pendente) return;
+    pendente = true;
+    requestAnimationFrame(() => { desenhar(); pendente = false; });
+  }, {passive: true});
+  /* ---------- Rolagem tela a tela ----------
+     Cada rolada (roda do mouse, deslizar no celular, setas do teclado) leva
+     exatamente para a próxima tela, com animação, e só aceita a próxima depois
+     que terminar. Assim o texto sempre para inteiro na tela. Depois da última
+     tela (endereço) a página rola normalmente até o rodapé. */
+  const posTela = i => percurso.offsetTop - alturaTopo() + curso() * (i / (N - 1));
+  const DURACAO = calmo ? 0 : 780;
+  let atual = Math.round(progresso()), animando = false, animacao = 0;
+
+  // desacelera no fim (começa já em movimento, para quem rola rápido não sentir atraso)
+  const suave = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  function irPara(i) {
+    i = Math.max(0, Math.min(N - 1, i));
+    atual = i;
+    const de = scrollY, para = posTela(i);
+    if (!DURACAO || Math.abs(para - de) < 2) { scrollTo(0, para); desenhar(); animando = false; return; }
+    animando = true;
+    const minha = ++animacao;                         // uma nova rolada substitui a animação em andamento
+    const t0 = performance.now();
+    const quadro = agora => {
+      if (minha !== animacao) return;
+      const k = Math.min(1, (agora - t0) / DURACAO);
+      scrollTo(0, de + (para - de) * suave(k));
+      desenhar();
+      if (k < 1) requestAnimationFrame(quadro); else animando = false;
+    };
+    requestAnimationFrame(quadro);
+  }
+
+  // está dentro do percurso? (entre a primeira e a última tela)
+  const dentro = () => scrollY <= posTela(N - 1) + 4;
+
+  // avança/volta uma tela; pode ser chamado no meio de uma animação (segue direto para a próxima)
+  function passo(direcao, e) {
+    if (direcao > 0 && atual >= N - 1) return false;                      // sai do percurso: rolagem normal
+    if (direcao < 0 && !dentro()) return false;                           // vindo do rodapé: rolagem normal
+    if (e) e.preventDefault();
+    if (direcao < 0 && scrollY > posTela(N - 1) + 4) irPara(N - 1);
+    else irPara(atual + direcao);
+    return true;
+  }
+
+  // roda do mouse / trackpad: cada "gesto" vale uma tela. O embalo do trackpad
+  // (eventos que vão diminuindo) continua sendo o mesmo gesto; uma rolada nova
+  // (pausa curta ou movimento que volta a crescer) já vale a próxima tela.
+  let acumulado = 0, ultimoWheel = 0, ultimoDelta = 0, gestoUsado = false;
+  addEventListener('wheel', e => {
+    const agora = performance.now(), d = e.deltaY, dir = Math.sign(d);
+    if (!dir) return;
+    if (dir > 0 && (!dentro() || (atual >= N - 1 && !animando))) return;  // libera a rolagem até o rodapé
+    if (dir < 0 && !dentro()) return;
+    e.preventDefault();
+    const novoGesto = agora - ultimoWheel > 120 || Math.sign(ultimoDelta) !== dir || Math.abs(d) > Math.abs(ultimoDelta) * 1.6 + 4;
+    if (novoGesto) { acumulado = 0; gestoUsado = false; }
+    ultimoWheel = agora; ultimoDelta = d;
+    acumulado += d;
+    if (!gestoUsado && Math.abs(acumulado) > 20) { gestoUsado = true; passo(dir); }
+  }, {passive: false});
+
+  // celular: deslizar o dedo
+  let toqueY = null;
+  addEventListener('touchstart', e => { toqueY = e.touches[0].clientY; }, {passive: true});
+  addEventListener('touchmove', e => {
+    if (toqueY === null) return;
+    const dy = toqueY - e.touches[0].clientY;
+    if ((dy > 0 && dentro() && atual < N - 1) || (dy < 0 && dentro())) e.preventDefault();
+  }, {passive: false});
+  addEventListener('touchend', e => {
+    if (toqueY === null) return;
+    const dy = toqueY - e.changedTouches[0].clientY;
+    toqueY = null;
+    if (Math.abs(dy) > 40) passo(Math.sign(dy));
+  }, {passive: true});
+
+  // teclado
+  addEventListener('keydown', e => {
+    if (/input|textarea|select/i.test(document.activeElement.tagName)) return;
+    const baixo = ['ArrowDown', 'PageDown', ' '].includes(e.key), cima = ['ArrowUp', 'PageUp'].includes(e.key);
+    if (baixo || cima) passo(baixo ? 1 : -1, e);
+  });
+
+  // se a pessoa arrastar a barra de rolagem e soltar no meio de uma troca, completa até a tela mais próxima
+  let parado;
+  addEventListener('scroll', () => {
+    if (animando) return;
+    clearTimeout(parado);
+    parado = setTimeout(() => {
+      if (animando || !dentro()) return;
+      const p = progresso(), perto = Math.round(p);
+      if (Math.abs(p - perto) > .02) irPara(perto); else atual = perto;
+    }, 180);
+  }, {passive: true});
+
+  addEventListener('resize', () => { desenhar(); if (dentro()) scrollTo(0, posTela(atual)); });
+  desenhar();
+
+  document.querySelectorAll('[data-p]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    irPara(+a.dataset.p);
+  }));
+</script>
+</body>
+</html>
