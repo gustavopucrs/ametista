@@ -207,10 +207,14 @@
   .passos p{color:var(--texto);font-size:.9rem}
   @media (max-width:1080px){.formatos{grid-template-columns:repeat(2,1fr)}.formato p{font-size:.84rem}}
   @media (max-width:860px){.at-topo{grid-template-columns:1fr}.at-topo .texto{display:none}}
+  .dica-arraste{display:none}
   @media (max-width:760px){
+    .dica-arraste{display:block;margin-top:.55rem;font-size:.72rem;font-weight:600;letter-spacing:.06em;color:var(--ametista)}
+    .dica-arraste span{display:inline-block;animation:aponta 1.4s ease-in-out infinite}
+    @keyframes aponta{50%{transform:translateX(5px)}}
     .tela .larga{width:100%;padding:0 22px}
     /* no celular os cartões viram uma faixa que desliza para o lado */
-    .formatos,.passos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.8rem;margin:.9rem -22px 0;padding:0 22px .4rem;scrollbar-width:none}
+    .formatos,.passos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.8rem;margin:.9rem -22px 0;padding:0 22px .4rem;scroll-padding-inline:22px;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x}
     .formatos::-webkit-scrollbar,.passos::-webkit-scrollbar{display:none}
     .formato,.passos li{flex:0 0 80%;scroll-snap-align:start;padding:1.1rem 1.1rem 1.2rem;box-shadow:0 10px 26px -18px rgba(33,26,43,.4)}
     .formato h3{font-size:1.3rem}.formato p,.passos p{font-size:.84rem}.formato small{margin-bottom:.5rem}
@@ -345,6 +349,7 @@
         <div class="formato"><small>Você escolhe</small><h3>Híbrido</h3><p>Em alguns dias fica melhor nos receber na sua casa, em outros ir até a clínica? Aqui você pode escolher o espaço mais adequado para a sua rotina.</p></div>
         <div class="formato"><small>Sem esperar a alta</small><h3>Internação</h3><p>Seu pet não precisa interromper as sessões de fisioterapia ou aguardar a alta para iniciar. Nossa equipe vai até a clínica onde ele está.</p></div>
       </div>
+      <p class="dica-arraste" aria-hidden="true">Arraste para o lado para ver mais <span>→</span></p>
     </div></div>
 
     <!-- 6. Como funciona -->
@@ -356,6 +361,7 @@
         <li><span class="n">2</span><b>Tratamento individualizado</b><p>Cada paciente passa por avaliação para determinação do diagnóstico e do tratamento individualizado.</p></li>
         <li><span class="n">3</span><b>Acompanhamento em equipe</b><p>Todo o corpo clínico conhece o caso, e as veterinárias se reúnem semanalmente para acompanhar a evolução e ajustar protocolos.</p></li>
       </ol>
+      <p class="dica-arraste" aria-hidden="true">Arraste para o lado para ver mais <span>→</span></p>
     </div></div>
 
     <!-- 7. Endereço -->
@@ -538,19 +544,25 @@
     if (!gestoUsado && Math.abs(acumulado) > 20) { gestoUsado = true; passo(dir); }
   }, {passive: false});
 
-  // celular: deslizar o dedo
-  let toqueY = null;
-  addEventListener('touchstart', e => { toqueY = e.touches[0].clientY; }, {passive: true});
-  addEventListener('touchmove', e => {
-    if (toqueY === null) return;
-    const dy = toqueY - e.touches[0].clientY;
+  // celular: deslizar o dedo. Deslize vertical troca de tela; deslize horizontal
+  // fica livre para arrastar as faixas de cartões (atendimentos e como funciona).
+  let toque = null;
+  addEventListener("touchstart", e => {
+    const t = e.touches[0];
+    toque = {x: t.clientX, y: t.clientY, eixo: null, naFaixa: !!e.target.closest(".formatos, .passos")};
+  }, {passive: true});
+  addEventListener("touchmove", e => {
+    if (!toque) return;
+    const t = e.touches[0], dx = toque.x - t.clientX, dy = toque.y - t.clientY;
+    if (!toque.eixo && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) toque.eixo = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
+    if (toque.eixo !== "y") return;                                       // arrastando para o lado: deixa a faixa rolar
     if ((dy > 0 && dentro() && atual < N - 1) || (dy < 0 && dentro())) e.preventDefault();
   }, {passive: false});
-  addEventListener('touchend', e => {
-    if (toqueY === null) return;
-    const dy = toqueY - e.changedTouches[0].clientY;
-    toqueY = null;
-    if (Math.abs(dy) > 40) passo(Math.sign(dy));
+  addEventListener("touchend", e => {
+    if (!toque) return;
+    const t = e.changedTouches[0], dy = toque.y - t.clientY, eixo = toque.eixo;
+    toque = null;
+    if (eixo === "y" && Math.abs(dy) > 40) passo(Math.sign(dy));
   }, {passive: true});
 
   // teclado
