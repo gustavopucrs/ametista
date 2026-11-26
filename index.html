@@ -148,6 +148,7 @@
 
   /* ---------- Celular: a sala numa faixa no topo, o texto embaixo em fundo sólido ---------- */
   @media (max-width:760px){
+    .nevoa{filter:none;inset:-15% -30%}
     .palco{--foto:38%;background:var(--papel)}
     .fotos{bottom:auto;height:var(--foto)}
     .sala{transform-origin:50% 50%}
@@ -442,8 +443,9 @@
     joia.classList.add("brilha"); joiaCaixa.classList.add("brilhando");
   }
 
+  let pVirtual = null;                     // progresso durante a animação (a página só é rolada no fim)
   function desenhar() {
-    const p = progresso();
+    const p = pVirtual ?? progresso();
     salas.forEach((s, k) => {
       const {ini, fim} = vidaSala[k];
       if (ini < 0) return;
@@ -483,7 +485,7 @@
   addEventListener('scroll', () => {
     if (pendente) return;
     pendente = true;
-    requestAnimationFrame(() => { desenhar(); pendente = false; });
+    requestAnimationFrame(() => { if (!animando) desenhar(); pendente = false; });
   }, {passive: true});
   /* ---------- Rolagem tela a tela ----------
      Cada rolada (roda do mouse, deslizar no celular, setas do teclado) leva
@@ -500,16 +502,31 @@
     i = Math.max(0, Math.min(N - 1, i));
     atual = i;
     const de = scrollY, para = posTela(i);
-    if (!DURACAO || Math.abs(para - de) < 2) { scrollTo(0, para); desenhar(); animando = false; return; }
-    animando = true;
     const minha = ++animacao;                         // uma nova rolada substitui a animação em andamento
+    if (!DURACAO) { pVirtual = null; scrollTo(0, para); desenhar(); animando = false; return; }
+    animando = true;
     const t0 = performance.now();
+    // vindo do rodapé (fora do percurso): rola a página de verdade até a última tela
+    if (de > posTela(N - 1) + 4) {
+      const quadroPagina = agora => {
+        if (minha !== animacao) return;
+        const k = Math.min(1, (agora - t0) / DURACAO);
+        scrollTo(0, de + (para - de) * suave(k)); desenhar();
+        if (k < 1) requestAnimationFrame(quadroPagina); else animando = false;
+      };
+      requestAnimationFrame(quadroPagina);
+      return;
+    }
+    // dentro do percurso: a página fica parada (a cena é fixa na tela) e só a cena é animada.
+    // Isso é bem mais fluido no celular do que rolar a página quadro a quadro.
+    const pIni = pVirtual ?? progresso();
     const quadro = agora => {
       if (minha !== animacao) return;
       const k = Math.min(1, (agora - t0) / DURACAO);
-      scrollTo(0, de + (para - de) * suave(k));
+      pVirtual = pIni + (i - pIni) * suave(k);
       desenhar();
-      if (k < 1) requestAnimationFrame(quadro); else animando = false;
+      if (k < 1) requestAnimationFrame(quadro);
+      else { pVirtual = null; scrollTo(0, para); animando = false; desenhar(); }
     };
     requestAnimationFrame(quadro);
   }
@@ -557,12 +574,13 @@
     if (!toque.eixo && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) toque.eixo = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
     if (toque.eixo !== "y") return;                                       // arrastando para o lado: deixa a faixa rolar
     if ((dy > 0 && dentro() && atual < N - 1) || (dy < 0 && dentro())) e.preventDefault();
+    if (!toque.disparou && Math.abs(dy) > 36) { toque.disparou = true; passo(Math.sign(dy)); }  // responde sem esperar soltar o dedo
   }, {passive: false});
   addEventListener("touchend", e => {
     if (!toque) return;
-    const t = e.changedTouches[0], dy = toque.y - t.clientY, eixo = toque.eixo;
+    const t = e.changedTouches[0], dy = toque.y - t.clientY, eixo = toque.eixo, disparou = toque.disparou;
     toque = null;
-    if (eixo === "y" && Math.abs(dy) > 40) passo(Math.sign(dy));
+    if (eixo === "y" && !disparou && Math.abs(dy) > 36) passo(Math.sign(dy));
   }, {passive: true});
 
   // teclado
@@ -584,7 +602,13 @@
     }, 180);
   }, {passive: true});
 
-  addEventListener('resize', () => { desenhar(); if (dentro()) scrollTo(0, posTela(atual)); });
+  // a barra de endereço do celular aparecendo/sumindo não faz a página pular
+  let larguraAnterior = innerWidth;
+  addEventListener('resize', () => {
+    desenhar();
+    if (innerWidth !== larguraAnterior && dentro() && !animando) scrollTo(0, posTela(atual));  // só quando a largura muda de verdade
+    larguraAnterior = innerWidth;
+  });
   desenhar();
 
   document.querySelectorAll('[data-p]').forEach(a => a.addEventListener('click', e => {
